@@ -6,7 +6,7 @@ const tabs = [
   { id: 'projects',  label: 'Professional Projects',  count: projects.length  },
   { id: 'personalProjects',  label: 'Personal Projects',  count: personalProjects.length  },
   { id: 'teaching',  label: 'Teaching',  count: teaching.length  },
-  { id: 'research',  label: 'Research',  count: research.length  },
+  { id: 'researchOutputs',  label: 'Research',  count: research.length  },
 ];
 ---
 
@@ -43,7 +43,9 @@ const tabs = [
             <h3 class="card-title">{project.title}</h3>
             {project.live
               ? <span class="badge badge--live">Live ↗</span>
-              : <span class="badge badge--repo">Repo only</span>
+              : project.github
+                ? <span class="badge badge--repo">Repo only</span>
+                : null
             }
           </div>
           <p class="card-desc">{project.description}</p>
@@ -87,7 +89,9 @@ const tabs = [
             <h3 class="card-title">{project.title}</h3>
             {project.live
               ? <span class="badge badge--live">Live ↗</span>
-              : <span class="badge badge--repo">Repo only</span>
+              : project.github
+                ? <span class="badge badge--repo">Repo only</span>
+                : null
             }
           </div>
           <p class="card-desc">{project.description}</p>
@@ -146,7 +150,7 @@ const tabs = [
   </div>
 
   <!-- Research Panel -->
-  <div class="tab-panel" id="research" role="tabpanel">
+  <div class="tab-panel" id="researchOutputs" role="tabpanel">
     <div class="cards-grid">
       {research.map((item: ResearchOutput) => (
         <article class="card">
@@ -213,6 +217,7 @@ const tabs = [
   /* ── Tabs ── */
   .tabs {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.25rem;
     border-bottom: 2px solid #e5e7eb;
     margin-bottom: 2rem;

@@ -30,7 +30,7 @@ import AboutMe from '../components/AboutMe.astro';
   <Section id="education" eyebrow="02 / " title="Education">
     <Timeline>
       <TimelineItem date="2027" title="M.Eng. in Computer Science" org="Massachusetts Institute of Technology" badges={['GPA: 5.0/5.0']} toggleLabel="Courses and Details">
-        <p>This journey is currently in progress. More info coming soon!</p>
+        <p>I am completing an MEng thesis with Prof. Chara Podimata on evaluating LLMs as human simulators.</p>
       </TimelineItem>
       <TimelineItem date="2026" title="B.S. in Computer Science and Engineering & Mathematics" org="Massachusetts Institute of Technology" toggleLabel="Courses and Details"
       badges={['GPA: 4.8 / 5.0', 'HKN Honor Society']}>
@@ -68,16 +68,43 @@ import AboutMe from '../components/AboutMe.astro';
 
   <Section id="research" eyebrow="04 /" title="Research">
     <p>
-      While figuring out my research focus, I explored theoretical computer science, sustainability, and economics.
+      My current work is my MEng thesis on evaluating LLMs as human simulators. I have also worked on digital humanities, AI education, materials substitution, theoretical computer science, sustainability, and economics.
     </p>
     <Timeline>
-      <TimelineItem date="June 2026 – current" title="Modeling Copper Substitution" org="MIT Materials Sustainability Lab"
+      <TimelineItem date="September 2026 – current" title="Evaluating LLMs as Human Simulators" org="MIT MEng Thesis, advised by Prof. Chara Podimata"
       highlights={['⭐ Main Contributor']}
-      skills={['AI', 'Python', 'Pandas', 'Matplotlib']}
+      skills={['Python', 'LLMs', 'Pandas', 'GPU experiments', 'Coding agents']}
       toggleLabel="About the project">
         <p>
-          Writing programs and building a UI to moddle how the market share of copper changes
-          as aluminum price, copper price, and price ratios change.
+          Built Python pipelines comparing LLM survey responses with human ANES and OpinionQA distributions on fidelity, consistency, and demographic sensitivity.
+          Ran GPU experiments with Llama and HumanLM personas, and used coding agents to implement, debug, and iterate the code.
+        </p>
+      </TimelineItem>
+      <TimelineItem date="October 2026 – December 2026" title="Libraries as Diplomatic Institutions" org="MIT, with Prof. Wiebke Denecke"
+      highlights={['⭐ Main Contributor']}
+      skills={['Python', 'Claude API', 'Pandas', 'Matplotlib', 'Web scraping']}
+      toggleLabel="About the project">
+        <p>
+          Supported a comparative study of book circulation in the Momijiyama and Hōsa libraries.
+          Built a Python pipeline that scraped 1,115 Hōsa catalogue records and translated 1,283 archival Japanese provenance records with the Claude API, then cleaned and visualized edition origin, provenance language, and transfer routes.
+        </p>
+      </TimelineItem>
+      <TimelineItem date="June 2026 – current" title="Modeling Copper Substitution" org="MIT Materials Sustainability Lab"
+      highlights={['⭐ Main Contributor', {label: 'Interview chatbot', href: "https://gwyntangog.github.io/msl_interview_chat/"}, {label: 'Dashboard', href: "https://gwyntangog.github.io/msl_analysis/"}]}
+      skills={['AI', 'Python', 'Pandas', 'Matplotlib', 'JavaScript']}
+      toggleLabel="About the project">
+        <p>
+          Built a dashboard and interview chatbot for material substitution research.
+          The dashboard models how copper product demand changes with material prices, and the chatbot answers questions grounded in interviews with companies across the critical minerals value chain.
+        </p>
+      </TimelineItem>
+      <TimelineItem date="January 2026 – February 2026" title="RAICA / RAISE Playground" org="MIT RAISE"
+      highlights={['⭐ Main Contributor']}
+      skills={['Python', 'Pandas', 'Scratch', 'Data analysis']}
+      toggleLabel="About the project">
+        <p>
+          Built a Python toolkit that parsed 141 student Scratch AI projects from 17 cohorts (2021–2025) into analysis tables and summary statistics.
+          Represented each project as a forest of block trees and measured computational-thinking concepts and AI-output use.
         </p>
       </TimelineItem>
       <TimelineItem date="February 2026 – May 2026" title="Alogrithms Wiki" org="MIT Future Tech"

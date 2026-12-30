@@ -39,6 +39,34 @@ export interface ResearchOutput {
 
 export const projects: Project[] = [
   {
+    title: "Evaluating LLMs as Human Simulators",
+    description: "My MEng thesis with Prof. Chara Podimata. I built Python pipelines that compare LLM survey responses with human ANES and OpinionQA distributions on fidelity, consistency, and demographic sensitivity, and ran GPU experiments with Llama and HumanLM personas.",
+    tech: ["Python", "LLMs", "Pandas", "GPU", "Coding agents"],
+    github: "https://github.com/gwyntangog/thesis_experiments",
+    image: `${import.meta.env.BASE_URL}/assets/thumbnails/thesis_fidelity.png`,
+    wip: "true",
+  },
+  {
+    title: "Momijiyama and Hōsa Library Pipeline",
+    description: "For Prof. Wiebke Denecke's comparative study of the Momijiyama and Hōsa libraries, I scraped 1,115 Hōsa catalogue records, translated 1,283 archival Japanese provenance records with the Claude API, and visualized edition origin, provenance language, and transfer routes.",
+    tech: ["Python", "Claude API", "Pandas", "Matplotlib", "Web scraping"],
+    github: "https://github.com/gwyntangog/shogunal_library",
+    image: `${import.meta.env.BASE_URL}/assets/thumbnails/momijiyama_editions.png`,
+  },
+  {
+    title: "Material Substitution Interview Chatbot",
+    description: "A chatbot grounded in interviews with companies across the critical minerals value chain. Ask about copper substitution, how firms respond to prices, and what specific companies said. Responses draw on interviews conducted in 2025–2026.",
+    tech: ["Astro", "JavaScript", "LLMs", "HTML", "CSS"],
+    github: "https://github.com/gwyntangog/msl_interview_chat",
+    image: `${import.meta.env.BASE_URL}/assets/thumbnails/msl_interview_bot.png`,
+    live: "https://gwyntangog.github.io/msl_interview_chat/",
+  },
+  {
+    title: "RAICA Scratch AI Analysis Toolkit",
+    description: "For MIT RAISE, I built a Python toolkit that parsed 141 student Scratch AI projects from 17 cohorts (2021–2025). Each project is represented as a forest of block trees, then summarized for computational-thinking concepts and AI-output use.",
+    tech: ["Python", "Pandas", "Scratch", "Data analysis"],
+  },
+  {
     title: "Material Substitution Data Dashboard",
     description: "A dashboard that shows how the demand for products predominantly made of copper change with material prices. Makes use of synthetic interview data to create utility functions.",
     tech: ["Python", "Pandas", "Matplotlib", "Javascript","HTML","CSS"],
@@ -57,14 +85,30 @@ export const projects: Project[] = [
 ];
 
 export const personalProjects: PersonalProject[] = [
-     {
+  {
+    title: "Gwyn's PokeBlog",
+    description: "A personal blog for Pokémon league nights, tournaments, and card shows. Posts include match records, event notes, and photos from around Boston.",
+    tech: ["Astro", "JavaScript", "HTML", "CSS"],
+    github: "https://github.com/gwyntangog/pokeblog",
+    image: `${import.meta.env.BASE_URL}/assets/thumbnails/pokeblog.png`,
+    live: "https://gwyntangog.github.io/pokeblog/",
+  },
+  {
+    title: "Trade Tracker",
+    description: "A private ledger for Pokémon card trades, purchases, and sales. It tracks cash in and out, keeps a trade binder, and stores history separately from the cards themselves.",
+    tech: ["TypeScript", "Node.js", "SQLite", "HTML", "CSS"],
+    github: "https://github.com/gwyntangog/tradetracker",
+    image: `${import.meta.env.BASE_URL}/assets/thumbnails/tradetracker.png`,
+    live: "https://tradetracker.up.railway.app/",
+    wip: "true",
+  },
+  {
     title: "Pokemon Cards Expected Value Calculator",
     description: "A dashboard that shows you the expected value you get from opening packs, how many packs you need to open to pull a card of a specific rarity, and how many packs you expect to open when chasing a card. I made this to discourage myself from the gambling side of pokemon.",
     tech: ["Javascript", "HTML", "CSS", "API", "Fullstack","Frontend","Backend"],
     github: "https://github.com/gwyntangog/ev_calc",
     image: `${import.meta.env.BASE_URL}/assets/thumbnails/pokemon_ev_calc.png`,
     live: "https://pokemon-ev-calculator.onrender.com/",
-    wip: "true",
   },
   {
     title: "Journal Cooking",
