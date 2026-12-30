@@ -49,6 +49,7 @@ const tabs = [
             }
           </div>
           <p class="card-desc">{project.description}</p>
+          {project.note && <p class="card-note">{project.note}</p>}
           <div class="tag-row">
             {project.tech.map((t: string) => <span class="tag">{t}</span>)}
           </div>
@@ -323,6 +324,13 @@ const tabs = [
     line-height: 1.6;
     margin: 0;
     flex: 1; /* pushes card-links to the bottom */
+  }
+
+  .card-note {
+    font-size: 0.8rem;
+    color: #6b7280;
+    margin: 0;
+    font-style: italic;
   }
 
   /* ── Tech tags ── */

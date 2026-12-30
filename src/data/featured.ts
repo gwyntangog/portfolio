@@ -6,6 +6,7 @@ export interface Project {
   live?: string;
   image?: string;
   wip?: string;
+  note?: string;
 }
 
 export interface PersonalProject {
@@ -65,6 +66,7 @@ export const projects: Project[] = [
     title: "RAICA Scratch AI Analysis Toolkit",
     description: "For MIT RAISE, I built a Python toolkit that parsed 141 student Scratch AI projects from 17 cohorts (2021–2025). Each project is represented as a forest of block trees, then summarized for computational-thinking concepts and AI-output use.",
     tech: ["Python", "Pandas", "Scratch", "Data analysis"],
+    note: "No images due to confidentiality.",
   },
   {
     title: "Material Substitution Data Dashboard",
@@ -109,6 +111,7 @@ export const personalProjects: PersonalProject[] = [
     github: "https://github.com/gwyntangog/ev_calc",
     image: `${import.meta.env.BASE_URL}/assets/thumbnails/pokemon_ev_calc.png`,
     live: "https://pokemon-ev-calculator.onrender.com/",
+    wip: "true",
   },
   {
     title: "Journal Cooking",
